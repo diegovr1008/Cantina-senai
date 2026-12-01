@@ -8,6 +8,10 @@ PRECOS = {"suco": 5.0, "salgado": 6.5, "bolo": 4.0}
  
  
 def comprar(saldo, item):
+
+    if item not in PRECOS:
+        return "ITEM NAO EXISTE"
+    
     preco = PRECOS[item]
     if saldo >= preco:
         return saldo - preco
